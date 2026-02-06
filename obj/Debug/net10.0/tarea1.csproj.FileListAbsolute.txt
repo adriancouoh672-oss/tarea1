@@ -1,0 +1,14 @@
+C:\fayne\tarea1\bin\Debug\net10.0\tarea1.exe
+C:\fayne\tarea1\bin\Debug\net10.0\tarea1.deps.json
+C:\fayne\tarea1\bin\Debug\net10.0\tarea1.runtimeconfig.json
+C:\fayne\tarea1\bin\Debug\net10.0\tarea1.dll
+C:\fayne\tarea1\bin\Debug\net10.0\tarea1.pdb
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.GeneratedMSBuildEditorConfig.editorconfig
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.AssemblyInfoInputs.cache
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.AssemblyInfo.cs
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.csproj.CoreCompileInputs.cache
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.dll
+C:\fayne\tarea1\obj\Debug\net10.0\refint\tarea1.dll
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.pdb
+C:\fayne\tarea1\obj\Debug\net10.0\tarea1.genruntimeconfig.cache
+C:\fayne\tarea1\obj\Debug\net10.0\ref\tarea1.dll
